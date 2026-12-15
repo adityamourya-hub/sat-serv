@@ -1,5 +1,10 @@
 # drq
 
+<!-- portfolio-context -->
+**Research track — Research archive.** Specialized systems research; separate from the public core engineering track. [Research index](https://github.com/adityamourya-hub).
+<!-- /portfolio-context -->
+
+
 A command-and-control substrate designed for the Indian Air Force. It provides sub-second volumetric surveillance, hypersonic threat detection, and symplectic orbital prediction at planetary scale.
 
 # Capabilities
